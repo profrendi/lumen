@@ -1,0 +1,10 @@
+[2026-12-12T10:22:44Z INFO  lumen::privacy] Filter iklan disusun dari 5 daftar (113.986019ms)
+[2026-12-12T10:22:46Z INFO  lumen::app] Diblokir: [xmlhttprequest] https://googleads.g.doubleclick.net/pagead/id
+[2026-12-12T10:22:46Z INFO  lumen::app] Diblokir: [xmlhttprequest] https://www.youtube.com/youtubei/v1/log_event?alt=json
+[2026-12-12T10:22:46Z INFO  lumen::app] Diblokir: [xmlhttprequest] https://www.youtube.com/youtubei/v1/log_event?alt=json
+[2026-12-12T10:22:47Z INFO  lumen::app] Diblokir: [xmlhttprequest] https://www.youtube.com/youtubei/v1/log_event?alt=json
+[2026-12-12T10:22:47Z INFO  lumen::app] Diblokir: [image] https://www.google.com/pagead/lvz?evtid=ACd6KtwU52QVaLkkMPFCp6Os8hiQoajn0ZV8uP1D8Rovs2LM3E5f6TIKwD4dsmVb3wRRYHvEHRVXZWy9ZnMIImXzVdFsh7UIFg&req_ts=1797070965&pg=MainAppBootstrap%3AHome&az=1&sigh=AB9vU427anN87y-BBuC33LdpGOU5eRfrOQ
+[2026-12-12T10:22:47Z INFO  lumen::app] Diblokir: [xmlhttprequest] https://www.youtube.com/youtubei/v1/log_event?alt=json
+[2026-12-12T10:22:47Z INFO  lumen::app] Diblokir: [xmlhttprequest] https://www.youtube.com/youtubei/v1/log_event?alt=json
+[2026-12-12T10:22:48Z INFO  lumen::app] Diblokir: [script] https://static.doubleclick.net/instream/ad_status.js
+[2026-12-12T10:22:48Z INFO  lumen::app] Diblokir: [image] https://www.youtube.com/generate_204?u1z64A
